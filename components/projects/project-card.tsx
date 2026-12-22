@@ -1,8 +1,10 @@
 import Image from "next/image"
 import {
   ArrowUpRight,
+  AtSign,
   Bot,
   Globe2,
+  PanelsTopLeft,
   QrCode,
   Sparkles,
   Terminal,
@@ -20,6 +22,8 @@ const PROJECT_ICONS: Record<ProjectIcon, LucideIcon> = {
   QrCode,
   Terminal,
   Globe2,
+  AtSign,
+  PanelsTopLeft,
 }
 
 function ProjectIconBox({
@@ -139,6 +143,11 @@ export function ProjectCard({ project }: { project: Project }) {
             ) : null}
             {project.npmUrl ? (
               <ExternalTextLink href={project.npmUrl}>npm</ExternalTextLink>
+            ) : null}
+            {project.chromeUrl ? (
+              <ExternalTextLink href={project.chromeUrl}>
+                Chrome Store
+              </ExternalTextLink>
             ) : null}
           </div>
         </div>

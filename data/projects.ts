@@ -5,6 +5,8 @@ export type ProjectIcon =
   | "QrCode"
   | "Terminal"
   | "Globe2"
+  | "AtSign"
+  | "PanelsTopLeft"
 
 export type Project = {
   name: string
@@ -15,6 +17,7 @@ export type Project = {
   liveUrl?: string
   githubUrl?: string
   npmUrl?: string
+  chromeUrl?: string
   status?: string
 }
 
@@ -23,6 +26,27 @@ export type Project = {
  * Edit this file to add, reorder, or feature projects — no GitHub sync.
  */
 export const projects: Project[] = [
+  {
+    name: "OpenNames",
+    description:
+      "A free, open-source MCP server that lets AI apps like Claude and Cursor look up domains, npm, and PyPI names with live data instead of guessing.",
+    icon: "AtSign",
+    logo: "/projects/opennames.svg",
+    technologies: ["TypeScript", "MCP", "Cloudflare Workers", "AI"],
+    liveUrl: "https://opennames.vercel.app",
+    githubUrl: "https://github.com/AnalShaju/opennames",
+  },
+  {
+    name: "TabPeace",
+    description:
+      "A Chrome extension that tidies your tabs from plain words. It groups, finds, and closes them, and nothing changes until you approve.",
+    icon: "PanelsTopLeft",
+    logo: "/projects/tabpeace.png",
+    technologies: ["Chrome Extension", "AI"],
+    liveUrl: "https://www.tabpeace.xyz",
+    chromeUrl:
+      "https://chromewebstore.google.com/detail/tabpeace/gjbapigoememnjmohcbhpgicclgjhaon",
+  },
   {
     name: "TextToViral",
     description:

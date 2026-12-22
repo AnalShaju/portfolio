@@ -1,3 +1,5 @@
+import { ArrowUpRight, Trophy } from "lucide-react";
+
 import { HeroHeading } from "@/components/hero-heading";
 import { HeroPortrait } from "@/components/hero-portrait";
 import { PhotoBanner } from "@/components/photo-banner";
@@ -51,6 +53,46 @@ export default function Home() {
                 {site.experience.description}
               </p>
             </div>
+          </section>
+
+          <SectionRule />
+
+          <section
+            id="achievements"
+            aria-labelledby="achievements-heading"
+            className="scroll-mt-8 px-4 py-8 sm:px-6 sm:py-10"
+          >
+            <SectionChip id="achievements-heading">Achievements</SectionChip>
+            <ul className="mt-5 flex max-w-[40rem] flex-col gap-6">
+              {site.achievements.map((achievement) => (
+                <li key={achievement.title} className="flex gap-3.5">
+                  <span
+                    aria-hidden
+                    className="project-icon-box flex size-8 shrink-0 items-center justify-center rounded-md border text-muted-foreground"
+                  >
+                    <Trophy className="size-4" strokeWidth={1.75} />
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <h3 className="text-[1.0625rem] font-semibold tracking-tight text-foreground sm:text-[1.125rem]">
+                      {achievement.title}
+                    </h3>
+                    <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground sm:text-[16px]">
+                      {achievement.description}
+                    </p>
+                    <a
+                      href={achievement.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${achievement.title} on GitHub`}
+                      className="mt-2.5 inline-flex items-center gap-0.5 text-[12px] text-muted-foreground transition-colors duration-200 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    >
+                      GitHub
+                      <ArrowUpRight className="size-3 opacity-70" aria-hidden />
+                    </a>
+                  </div>
+                </li>
+              ))}
+            </ul>
           </section>
 
           <SectionRule />
