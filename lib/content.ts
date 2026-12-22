@@ -36,7 +36,7 @@ export const site = {
     {
       title: "2nd Place — 24° SHIFT, Gateways 2026",
       description:
-        "Won second place with Team Orange Protocol for OpsPilot, an AI DevOps copilot that investigates production incidents, finds the root cause, and recommends a fix for a human to approve.",
+        "Won second place at a 24-hour hackathon organised by Christ University, Bangalore. Our team, Orange Protocol, built OpsPilot, an AI DevOps copilot that investigates production incidents, finds the root cause, and recommends a fix for a human to approve.",
       githubUrl: "https://github.com/AnalShaju/opspilot",
     },
   ],
